@@ -1,5 +1,3 @@
-## TEST
+# Git Basic Class
 
-# Git_Basic
-
-GitHub 특강
+AAA
